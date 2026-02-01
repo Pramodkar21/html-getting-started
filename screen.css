@@ -1,4 +1,31 @@
 /* Add screen styles below */
-a.active {
-    font-weight: bold;
+body {
+    background: #D8D8D8;
+    margin-top: 100px;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.card {
+    background: #FB8500;
+    color: #D8D8D8;
+    margin: 0 auto;
+    width: 450px;
+    border-radius: 20px;
+}
+
+.card div {
+    padding: 20px;
+}
+
+h1 {
+    background: #2A9D8F;
+    margin: 0;
+    padding: 20px;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+}
+
+img {
+    float: left;
+    margin-right: 20px;
 }
